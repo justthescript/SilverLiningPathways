@@ -121,7 +121,26 @@
       'e064dc_f7a7048ffeb44325add33819969c9a43~mv2.jpg',
       'e064dc_3f44bd402c224c9581ef5a9ffd4658dc~mv2.jpg',
       'e064dc_3edc8fe4e86d47c09c7f37d5136a9e3b~mv2.jpg',
-      'e064dc_d274807fded048d5960ac9f16a6f856d~mv2.jpg'
+      'e064dc_d274807fded048d5960ac9f16a6f856d~mv2.jpg',
+      // Added from the Media Manager folder "New Gallery Upload"
+      '4cb683_c80921e237564fc9b60d956f6307ddba~mv2.png',
+      '4cb683_8914d91d336f428986b69e7e11e40b02~mv2.png',
+      '4cb683_e1c5deead5eb436982fa8da0a3de81bc~mv2.png',
+      '4cb683_38bb4c123fcb48ec84365ea77db7edfb~mv2.jpg',
+      '4cb683_4573122a95144662bfe7ad965637a0ed~mv2.png',
+      '4cb683_197ea21a98354d31829134aff6370d80~mv2.png',
+      '4cb683_8dd612e65be3402d9a601127d584093a~mv2.jpg',
+      '4cb683_b26b9ad51e564884a5886017a66887ad~mv2.jpg',
+      '4cb683_acd68df966614f15ab6f70648fb606e7~mv2.png',
+      '4cb683_53a317211ad94276bce3cc96cd4ee271~mv2.jpg',
+      '4cb683_a0ee37df319045848be9671811bc98ee~mv2.png',
+      '4cb683_5b40d0ca264b45ecb08113918b8cdf53~mv2.jpg',
+      '4cb683_8f0372e04f2843c1a030484b31e29118~mv2.jpg',
+      '4cb683_9639122eb5f94dc7b19af5b254bb4d6e~mv2.jpg',
+      '4cb683_ac54090b09594dec953dcb7d3a6e75a0~mv2.jpg',
+      '4cb683_cd873e2dd89e4739a7e3d02814eb391b~mv2.png',
+      '4cb683_bc0bf3baed31430490afa2a118da2f2e~mv2.jpg',
+      '4cb683_3e88f39587b340d3ba9225db4bdfd259~mv2.jpg'
     ]
   };
 
